@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ABFCDC;
+    padding: 20px;
+}
+.container{
+    align-items: center;
+    max-width: 650px;
+    background-color: #dbf1e9;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+#itemInput{
+    width: 400px;
+    padding: 5px 0;
+}
+.btn-adicionar{
+    background-color: #346351;
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.btn-excluir{
+    background-color: #346351;
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+#resultado{
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #bcc7c3;
+    border-left: 5px solid #346351;
+}

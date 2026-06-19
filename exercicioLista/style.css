@@ -1,0 +1,66 @@
+@import url('https://fonts.cdnfonts.com/css/christiany');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #778873;
+    color: #FDF6ED;
+    font-family: 'Christiany', sans-serif;
+    font-weight: 500;
+    text-align: center;
+}
+h1{
+    font-size: 60px;
+    padding-top: 300px;
+}
+#produtos{
+    background-color: #FDF6ED;
+    color: #778873;
+    padding: 20px;
+    border-radius: 5px;
+    border: none;
+    width: 260px;
+    padding: 5px 0;
+}
+#produtos:hover{
+    font-size: 16px;
+    transition: 350ms;
+    background-color: #FDF6ED;
+    color: #778873;
+}
+#precos{
+    background-color: #FDF6ED;
+    color: #778873;
+    padding: 20px;
+    border-radius: 5px;
+    border: none;
+    width: 50px;
+    padding: 5px 0;
+}
+#precos:hover{
+    font-size: 13px;
+    transition: 350ms;
+    background-color: #FDF6ED;
+    color: #778873;
+}
+.btn{
+    background-color: #FDF6ED;
+    color: #778873;
+    border-radius: 5px;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+.btn:hover{
+    font-size: 16px;
+    transition: 350ms;
+    background-color: #FDF6ED;
+    color: #778873;
+}
+#resultado{
+    margin-top: 5px;
+    font-size: 30px;
+}
